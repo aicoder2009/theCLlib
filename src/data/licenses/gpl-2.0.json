@@ -1,0 +1,15 @@
+{
+  "id": "gpl-2.0",
+  "spdxId": "GPL-2.0",
+  "name": "GNU General Public License v2.0",
+  "nickname": "GPL 2.0",
+  "text": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The licenses for most software are designed to take away your\nfreedom to share and change it. By contrast, the GNU General Public\nLicense is intended to guarantee your freedom to share and change free\nsoftware--to make sure the software is free for all its users.\n\n  This General Public License applies to most of the Free Software\nFoundation's software and to any other program whose authors commit to\nusing it.\n\n  [Full license text - see https://www.gnu.org/licenses/gpl-2.0.txt]\n\nCopyright (C) {{year}} {{author}}\n\nThis program is free software; you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation; either version 2 of the License, or\n(at your option) any later version.\n\nThis program is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the\nGNU General Public License for more details.",
+  "summary": "The GNU GPL v2 is a strong copyleft license. Modifications and derivatives must be released under the same license when distributed. Source code must be made available when distributing the software.",
+  "permissions": ["commercial-use", "modifications", "distribution", "private-use"],
+  "conditions": ["include-copyright", "document-changes", "disclose-source", "same-license", "state-changes"],
+  "limitations": ["no-liability", "no-warranty"],
+  "category": "copyleft",
+  "url": "https://spdx.org/licenses/GPL-2.0.html",
+  "osiApproved": true,
+  "fsfApproved": true
+}

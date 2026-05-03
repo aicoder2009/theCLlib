@@ -1,0 +1,15 @@
+{
+  "id": "gpl-3.0",
+  "spdxId": "GPL-3.0",
+  "name": "GNU General Public License v3.0",
+  "nickname": "GPL 3.0",
+  "text": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  When we speak of free software, we are referring to freedom, not\nprice. Our General Public Licenses are designed to make sure that you\nhave the freedom to share and change all versions of a program--to\nmake sure it remains free software for all its users.\n\n  To protect your rights, we need to prevent others from denying you\nthese rights or asking you to surrender the rights. Therefore, you\nhave certain responsibilities if you distribute copies of the software,\nor if you modify it: responsibilities to respect the freedom of others.\n\n  For example, if you distribute copies of such a program, whether\ngratis or for a fee, you must pass on to the recipients the same\nfreedoms that you received. You must make sure that they, too, receive\nor can get the source code. And you must show them these terms so they\nknow their rights.\n\n  Developers that use the GNU GPL protect your rights with two steps:\n(1) assert copyright on the software, and (2) offer you this License\ngiving you legal permission to copy, distribute and/or modify it.\n\n  [Full license text - see https://www.gnu.org/licenses/gpl-3.0.txt]\n\nCopyright (C) {{year}} {{author}}\n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or\n(at your option) any later version.\n\nThis program is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the\nGNU General Public License for more details.\n\nYou should have received a copy of the GNU General Public License\nalong with this program. If not, see <https://www.gnu.org/licenses/>.",
+  "summary": "Permissions of this strong copyleft license are conditioned on making available complete source code of licensed works and modifications, which include larger works using a licensed work, under the same license. Copyright and license notices must be preserved. Contributors provide an express grant of patent rights.",
+  "permissions": ["commercial-use", "modifications", "distribution", "patent-use", "private-use"],
+  "conditions": ["include-copyright", "document-changes", "disclose-source", "same-license", "state-changes"],
+  "limitations": ["no-liability", "no-warranty"],
+  "category": "copyleft",
+  "url": "https://spdx.org/licenses/GPL-3.0.html",
+  "osiApproved": true,
+  "fsfApproved": true
+}
